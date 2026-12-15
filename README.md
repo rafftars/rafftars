@@ -8,7 +8,7 @@
 
 \<br/>
 
-\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">
+\<a href="[https://github.com/rafftars](https://github.com/rafftars)">
 \<img src="[https://img.shields.io/badge/GitHub-Profile-00C853?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-00C853?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 
@@ -125,13 +125,13 @@ Our software development areas include:
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=06140D&title_color=00E676&icon_color=00E676&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=06140D\&title_color=00E676\&icon_color=00E676\&text_color=FFFFFF)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rafftars&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=06140D&title_color=00E676&icon_color=00E676&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=rafftars\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=06140D\&title_color=00E676\&icon_color=00E676\&text_color=FFFFFF)" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=06140D&title_color=00E676&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=06140D\&title_color=00E676\&text_color=FFFFFF)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rafftars&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=06140D&title_color=00E676&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=rafftars\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=06140D\&title_color=00E676\&text_color=FFFFFF)" />
 
 \<br/>
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=06140D&ring=00E676&fire=00E676&currStreakLabel=00E676](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=dark\&hide_border=true\&background=06140D\&ring=00E676\&fire=00E676\&currStreakLabel=00E676)" />
+\<img width="90%" src="[https://streak-stats.demolab.com?user=rafftars&theme=dark&hide_border=true&background=06140D&ring=00E676&fire=00E676&currStreakLabel=00E676](https://streak-stats.demolab.com?user=rafftars\&theme=dark\&hide_border=true\&background=06140D\&ring=00E676\&fire=00E676\&currStreakLabel=00E676)" />
 
 \</div>
 
@@ -139,7 +139,7 @@ Our software development areas include:
 
 \<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=06140D&color=00E676&line=00C853&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME\&bg_color=06140D\&color=00E676\&line=00C853\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rafftars&bg_color=06140D&color=00E676&line=00C853&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=rafftars\&bg_color=06140D\&color=00E676\&line=00C853\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
 
 \</div>
 
@@ -147,11 +147,11 @@ Our software development areas include:
 
 \<div align="center">
 
-\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+\<a href="[https://github.com/rafftars](https://github.com/rafftars)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<a href="www.linkedin.com/in/muhammad-ibna-waheed-b7196739b"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+\<a href="mailto\:rafftarbrand111@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
 \</div>
 
